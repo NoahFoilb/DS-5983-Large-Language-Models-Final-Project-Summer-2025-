@@ -1,0 +1,89 @@
+{
+  "evaluation_info": {
+    "total_models_analyzed": 10,
+    "data_source": "llm",
+    "evaluation_framework": "Comprehensive Academic Analysis"
+  },
+  "model_rankings": [
+    {
+      "Model": "Ensemble Baseline",
+      "Model_Key": "05_ensemble",
+      "Accuracy": 0.6295,
+      "Total_Examples": 2000,
+      "Correct_Predictions": 1259,
+      "Rank": 1
+    },
+    {
+      "Model": "OpenAI API (gpt-5)",
+      "Model_Key": "08_openai_api_gpt-5_",
+      "Accuracy": 0.625,
+      "Total_Examples": 2000,
+      "Correct_Predictions": 1250,
+      "Rank": 2
+    },
+    {
+      "Model": "OpenAI API (gpt-4)",
+      "Model_Key": "08_openai_api_gpt-4_",
+      "Accuracy": 0.624,
+      "Total_Examples": 2000,
+      "Correct_Predictions": 1248,
+      "Rank": 3
+    },
+    {
+      "Model": "OpenAI API (gpt-3.5-turbo)",
+      "Model_Key": "08_openai_api_gpt-3.5-turbo_",
+      "Accuracy": 0.618,
+      "Total_Examples": 2000,
+      "Correct_Predictions": 1236,
+      "Rank": 4
+    },
+    {
+      "Model": "Pattern-Based Baseline",
+      "Model_Key": "01_pattern",
+      "Accuracy": 0.5325,
+      "Total_Examples": 2000,
+      "Correct_Predictions": 1065,
+      "Rank": 5
+    },
+    {
+      "Model": "MLE Baseline",
+      "Model_Key": "02_mle",
+      "Accuracy": 0.5265,
+      "Total_Examples": 2000,
+      "Correct_Predictions": 1053,
+      "Rank": 6
+    },
+    {
+      "Model": "GPT-2 Best",
+      "Model_Key": "07_gpt2_gridsearch",
+      "Accuracy": 0.5,
+      "Total_Examples": 100,
+      "Correct_Predictions": 50,
+      "Rank": 7
+    },
+    {
+      "Model": "Speaker History Baseline",
+      "Model_Key": "04_history",
+      "Accuracy": 0.493,
+      "Total_Examples": 2000,
+      "Correct_Predictions": 986,
+      "Rank": 8
+    },
+    {
+      "Model": "TF-IDF Baseline",
+      "Model_Key": "03_tfidf",
+      "Accuracy": 0.4905,
+      "Total_Examples": 2000,
+      "Correct_Predictions": 981,
+      "Rank": 9
+    },
+    {
+      "Model": "Simple Zero Shot LLM",
+      "Model_Key": "06_simple_llm",
+      "Accuracy": 0.4325,
+      "Total_Examples": 2000,
+      "Correct_Predictions": 865,
+      "Rank": 10
+    }
+  ]
+}

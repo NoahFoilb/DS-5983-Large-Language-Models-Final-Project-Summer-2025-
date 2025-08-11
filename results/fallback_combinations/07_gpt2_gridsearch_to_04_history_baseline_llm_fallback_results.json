@@ -1,0 +1,1403 @@
+{
+  "primary_model": "07_gpt2_gridsearch",
+  "fallback_model": "04_history_baseline",
+  "original_accuracy": 0.5,
+  "combined_accuracy": 0.52,
+  "improvement": 0.020000000000000018,
+  "total_predictions": 100,
+  "random_predictions": 56,
+  "non_random_predictions": 44,
+  "fallback_applied": 56,
+  "fallback_accuracy": 0.5178571428571429,
+  "predictions": [
+    {
+      "current_text": "hi guys :)",
+      "true_addressee": "Nard",
+      "predicted_addressee": "Nard",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "bob2",
+        "Seveas",
+        "Nard"
+      ]
+    },
+    {
+      "current_text": "anybody knows about how I can see a Windows partition with Linux?",
+      "true_addressee": "Nard",
+      "predicted_addressee": "Nard",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Aladdin--",
+        "bob2",
+        "Seveas",
+        "Nard"
+      ]
+    },
+    {
+      "current_text": "and this third linux box isnt' on it",
+      "true_addressee": "bob2",
+      "predicted_addressee": "bob2",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "bob2",
+        "Aladdin--",
+        "dim"
+      ]
+    },
+    {
+      "current_text": "thanks, bob2",
+      "true_addressee": "nikkia",
+      "predicted_addressee": "nikkia",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "nikkia",
+        "bob2",
+        "Nard"
+      ]
+    },
+    {
+      "current_text": "Could somebody give me the comand line to mount an VFAT volume with read/write permissions to all users .",
+      "true_addressee": "Nard",
+      "predicted_addressee": "Nard",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "nikkia",
+        "dim",
+        "Nard"
+      ]
+    },
+    {
+      "current_text": "Seveas: a LOT of uk users are on pol.co.uk",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Aladdin--",
+        "Nard",
+        "Seveas",
+        "dim"
+      ]
+    },
+    {
+      "current_text": "Aladdin--, see my last line :)",
+      "true_addressee": "Aladdin--",
+      "predicted_addressee": "nikkia",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Aladdin--",
+        "dim",
+        "nikkia"
+      ]
+    },
+    {
+      "current_text": "Seveas, thx but I prefer to do it manually for now (running live cd)",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "hondje",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "nikkia",
+        "hondje"
+      ]
+    },
+    {
+      "current_text": "Seveas, that looked like you went on a banning spree. :)",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Aladdin--",
+        "Seveas"
+      ]
+    },
+    {
+      "current_text": "Seveas: aware of that, but someone had to ban them first. ;)",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "Aladdin--"
+      ]
+    },
+    {
+      "current_text": "sexcopter8000m, sure",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "sexcopter8000m",
+        "HWolf",
+        "ablyss"
+      ]
+    },
+    {
+      "current_text": "ok, and what's the command to view the list of partitions?",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "ablyss"
+      ]
+    },
+    {
+      "current_text": "anyone seen the movie \"The Island\"  i saw it last night",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "pretty good",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "anyone here have experience installing mono/xsp/mod_mono etc using atp get?",
+      "true_addressee": "ablyss",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "ablyss",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "peter_: best to just ask about the problem you're having",
+      "true_addressee": "peter_",
+      "predicted_addressee": "peter_",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "sexcopter8000m",
+        "peter_",
+        "ablyss"
+      ]
+    },
+    {
+      "current_text": "i get the message\" Depends: mono-jit (>= 1.1.7) but it is not going to be installed\"",
+      "true_addressee": "bob2",
+      "predicted_addressee": "bob2",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "bob2",
+        "sexcopter8000m",
+        "ablyss"
+      ]
+    },
+    {
+      "current_text": "seveas: i downloaded the script, but how do I run it? (i am learning linux ...)",
+      "true_addressee": "ablyss",
+      "predicted_addressee": "peter_",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "bob2",
+        "peter_",
+        "ablyss"
+      ]
+    },
+    {
+      "current_text": "dim, sudo bash winmac_fstab (instructions are in the script too)",
+      "true_addressee": "dim",
+      "predicted_addressee": "peter_",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "bob2",
+        "peter_",
+        "dim"
+      ]
+    },
+    {
+      "current_text": "peter_: it will, if they're available",
+      "true_addressee": "peter_",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "peter_",
+        "dim"
+      ]
+    },
+    {
+      "current_text": "peter_: paste your /etc/apt/sources.list to #flood",
+      "true_addressee": "peter_",
+      "predicted_addressee": "peter_",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "peter_",
+        "dim"
+      ]
+    },
+    {
+      "current_text": "Hello! I don't know why, but it seems that i lost my login settings's program.How can i reinstall it?",
+      "true_addressee": "bob2",
+      "predicted_addressee": "peter_",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "bob2",
+        "peter_"
+      ]
+    },
+    {
+      "current_text": "ok Seveas, it is sda2, so would i do \"mkfs.vfat /dev/sda2\"?",
+      "true_addressee": "bob2",
+      "predicted_addressee": "bob2",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "bob2",
+        "Seveas",
+        "AlexBO"
+      ]
+    },
+    {
+      "current_text": "sexcopter8000m, correct",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "bob2",
+        "sexcopter8000m",
+        "AlexBO"
+      ]
+    },
+    {
+      "current_text": "do i have to sudo that? and just to check, will windows be able to read and write to \"vfat\"?",
+      "true_addressee": "bob2",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "bob2",
+        "AlexBO"
+      ]
+    },
+    {
+      "current_text": "sexcopter8000m, yes and yes",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "bob2",
+        "sexcopter8000m",
+        "AlexBO"
+      ]
+    },
+    {
+      "current_text": "AlexBO, that would be gdmphotosetup",
+      "true_addressee": "AlexBO",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "sexcopter8000m",
+        "AlexBO"
+      ]
+    },
+    {
+      "current_text": "hmm, the cursor's just flashing on the following line. should it take long?",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "AlexBO"
+      ]
+    },
+    {
+      "current_text": "Seveas: I've disinstalled gdm!!!what have i done?!!!",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "it takes a while...",
+      "true_addressee": "AlexBO",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "AlexBO",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "how do I get static libraries on ubuntu?",
+      "true_addressee": "AlexBO",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "sexcopter8000m",
+        "AlexBO"
+      ]
+    },
+    {
+      "current_text": "they don't seem to be in the -dev packages",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "sexcopter8000m",
+        "AlexBO"
+      ]
+    },
+    {
+      "current_text": "Seveas: i've ubuntu.i have installed gnome-audio and it have disinstalled my gdm",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "TD",
+        "Seveas"
+      ]
+    },
+    {
+      "current_text": "Seveas: on fedora, static archives are in the -devel packages which is what I need. but not on ubuntu",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "AlexBO"
+      ]
+    },
+    {
+      "current_text": "TD, why would you need static libgtkmm libraries..?",
+      "true_addressee": "TD",
+      "predicted_addressee": "thelow",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "thelow",
+        "TD",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "Seveas: where can i set the sounds?",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "thelow",
+        "TD",
+        "Seveas",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "Seveas: that's a bit hard to explain right now",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "sexcopter8000m",
+        "leroj"
+      ]
+    },
+    {
+      "current_text": "Seveas: suffice it to say, that they're often useful",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "TD, dynamic libraries work just as fine with a good compiler and runtime system",
+      "true_addressee": "TD",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "TD",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "(such as what Ubuntu has)",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "TD",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "Seveas: do you know the answer to my question, or not?",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "Seveas",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "(unlike incompatibility heaven Crap Hat)",
+      "true_addressee": "TD",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "TD",
+        "sexcopter8000m"
+      ]
+    },
+    {
+      "current_text": "TD, i'm searching for it",
+      "true_addressee": "TD",
+      "predicted_addressee": "thelow",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": false,
+      "possible_addressees": [
+        "thelow",
+        "TD"
+      ]
+    },
+    {
+      "current_text": "chrissturm - What error are you getting?",
+      "true_addressee": "marcin",
+      "predicted_addressee": "chrissturm",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": false,
+      "possible_addressees": [
+        "thelow",
+        "marcin",
+        "mikul",
+        "chrissturm"
+      ]
+    },
+    {
+      "current_text": "bob2, this is what i have set up",
+      "true_addressee": "bob2",
+      "predicted_addressee": "bob2",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "dim",
+        "bob2",
+        "Aladdin--"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "dim: www.ubuntuguide.org",
+      "true_addressee": "dim",
+      "predicted_addressee": "Nard",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "dim",
+        "Aladdin--",
+        "Nard"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "i have 2 computers on a workgroup",
+      "true_addressee": "bob2",
+      "predicted_addressee": "bob2",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "dim",
+        "bob2",
+        "Aladdin--"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "Seveas: harsh ban",
+      "true_addressee": "Nard",
+      "predicted_addressee": "bob2",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Nard",
+        "bob2",
+        "dim"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "dim: Download and run http://www.ubuntulinux.nl/files/winmac_fstab to make your windows and mac partions mount automatically",
+      "true_addressee": "dim",
+      "predicted_addressee": "bob2",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "nikkia",
+        "bob2",
+        "dim",
+        "Nard"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "nikkia, i'll remove it in 5 minutes :)",
+      "true_addressee": "nikkia",
+      "predicted_addressee": "Aladdin--",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "Aladdin--",
+        "nikkia",
+        "dim"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "a metric lot",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Aladdin--",
+        "Seveas",
+        "nikkia"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "Aladdin--, mount -t vfat /dev/yourdrive /path/to/mountpoint -o user,umask=0000",
+      "true_addressee": "Aladdin--",
+      "predicted_addressee": "Aladdin--",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "hondje",
+        "Aladdin--",
+        "nikkia"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "sean13_,  thx alot :o)",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "hondje",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "oups",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "hondje",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "Seveas, thx alot",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "hondje",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "HWolf, unbanning :)",
+      "true_addressee": "HWolf",
+      "predicted_addressee": "Aladdin--",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "Aladdin--",
+        "HWolf"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "HWolf, those were collected bans from late june - early july",
+      "true_addressee": "HWolf",
+      "predicted_addressee": "Aladdin--",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "Aladdin--",
+        "HWolf"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "+b *!*@* << harsh ban :P",
+      "true_addressee": "HWolf",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "HWolf"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "crappy server put them back after I removed them",
+      "true_addressee": "ablyss",
+      "predicted_addressee": "HWolf",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "HWolf",
+        "ablyss"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "hi there, ok the drive is formatted as a primary partition in ntfs. now in ubuntu can i just reformat it to use fat?",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "HWolf",
+        "ablyss"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "mkfs.vfat /dev/your_ntfs_partition",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "sexcopter8000m",
+        "ablyss"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "i thought apt-get would install my dependencies automatically",
+      "true_addressee": "dim",
+      "predicted_addressee": "bob2",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "bob2",
+        "dim",
+        "ablyss"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "peter_: don't use packages meant for Debian with Ubuntu",
+      "true_addressee": "peter_",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "peter_",
+        "dim"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "cool, fingers crossed!",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "AlexBO"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "Seveas: that program where i can set, for example, the image of login",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "sexcopter8000m"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "sudo gdmsetup sets other tings",
+      "true_addressee": "AlexBO",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "AlexBO",
+        "sexcopter8000m"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "it doesn't seem to be \"accessing\" the disk",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "AlexBO"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "AlexBO, did you install kubuntu or ubuntu?",
+      "true_addressee": "AlexBO",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "AlexBO",
+        "sexcopter8000m"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "TD, be a bit more specific....",
+      "true_addressee": "TD",
+      "predicted_addressee": "TD",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "TD",
+        "AlexBO"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "Seveas: I need .a files for gtkmm",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "AlexBO"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "AlexBO, odd...",
+      "true_addressee": "AlexBO",
+      "predicted_addressee": "TD",
+      "is_correct": false,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "TD",
+        "AlexBO"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "hello. is there someone i could address a newbie question_",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "TD",
+        "Seveas",
+        "AlexBO"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "ok, think it's done. do i check by sudo fdisk -l?",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "thelow",
+        "TD",
+        "Seveas",
+        "AlexBO"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "that still says ntfs...",
+      "true_addressee": "AlexBO",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "TD",
+        "AlexBO",
+        "thelow",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "secopter?",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "thelow",
+        "sexcopter8000m",
+        "AlexBO",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "sexcopter",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "sexcopter8000m",
+        "AlexBO"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "sexcopter8000m, yeah, you shouls change that with sudo fdisk /dev/sda",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "leroj",
+        "AlexBO",
+        "sexcopter8000m"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "sexcopter8000m, yeah, you shouls change that with sudo cfdisk /dev/sda",
+      "true_addressee": "sexcopter8000m",
+      "predicted_addressee": "sexcopter8000m",
+      "is_correct": true,
+      "is_explicit": true,
+      "is_random": true,
+      "possible_addressees": [
+        "sexcopter8000m",
+        "AlexBO",
+        "leroj"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "the c is important",
+      "true_addressee": "TD",
+      "predicted_addressee": "TD",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "TD",
+        "leroj"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "leroj hello",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "TD",
+        "Seveas",
+        "leroj"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "i need to find out how to activate the root account, in order to compile emacs",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "TD",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "and in this case, i need .a files so it's ubuntu that's being crap",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "thelow",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "thanks",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "hondje",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "thelow",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "sudo passwd?",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "thelow",
+        "TD",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "to thelow*",
+      "true_addressee": "TD",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "thelow",
+        "TD",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "thelow, you do NOT need a root account to compile emacs",
+      "true_addressee": "TD",
+      "predicted_addressee": "TD",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "TD",
+        "chibifs"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "hi all",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "esac_",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "TD",
+        "chibifs"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "thelow, that is pure nonsense",
+      "true_addressee": "marcin",
+      "predicted_addressee": "TD",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "marcin",
+        "TD",
+        "chibifs"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "ok. great",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "marcin",
+        "chibifs"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "I installed mplayer on ubuntu hoary",
+      "true_addressee": "thelow",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "thelow",
+        "chibifs"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "is there anything i can do to fix breezy X keyboard problems?",
+      "true_addressee": "marcin",
+      "predicted_addressee": "marcin",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "thelow",
+        "marcin",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "hi",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "marcin",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "thelow",
+        "marcin",
+        "Seveas",
+        "chrissturm"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "and I got a question - how to change font in gmplayer? this default one is too big",
+      "true_addressee": "mikul",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "chrissturm",
+        "mikul",
+        "thelow",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "TD, libgtkmm-dev has /usr/lib/libgtkmm.a",
+      "true_addressee": "chibifs",
+      "predicted_addressee": "chibifs",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "marcin",
+        "chibifs",
+        "mikul",
+        "chrissturm"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "and .la and .so",
+      "true_addressee": "marcin",
+      "predicted_addressee": "chibifs",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "marcin",
+        "chrissturm",
+        "mikul",
+        "chibifs"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "i just got a @no cc in $path when trying to compile it",
+      "true_addressee": "mikul",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "marcin",
+        "chibifs",
+        "mikul"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "TD, libgtkmm2.0-dev too",
+      "true_addressee": "thelow",
+      "predicted_addressee": "thelow",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "marcin",
+        "thelow",
+        "chibifs"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "could someone help me with this? I also got simmilar problem with amule",
+      "true_addressee": "Seveas",
+      "predicted_addressee": "Seveas",
+      "is_correct": true,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "Seveas",
+        "thelow",
+        "chibifs"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "chibifs: i have no national characters and the keyboard properties dialog segfaults",
+      "true_addressee": "thelow",
+      "predicted_addressee": "marcin",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "thelow",
+        "marcin",
+        "Seveas"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    },
+    {
+      "current_text": "hmmm",
+      "true_addressee": "thelow",
+      "predicted_addressee": "Seveas",
+      "is_correct": false,
+      "is_explicit": false,
+      "is_random": true,
+      "possible_addressees": [
+        "thelow",
+        "marcin",
+        "Seveas",
+        "chrissturm"
+      ],
+      "fallback_used": true,
+      "fallback_model": "04_history_baseline"
+    }
+  ]
+}
